@@ -1,0 +1,1 @@
+function e(e,t,n,r=40){let i=n/1e3,a=[];for(let n=0;n<=r;n++){let o=n/r*i,s;if(t<1){let n=e*Math.sqrt(1-t*t);s=1-Math.exp(-t*e*o)*(Math.cos(n*o)+t*e/n*Math.sin(n*o))}else s=1-Math.exp(-e*o)*(1+e*o);a.push(+s.toFixed(4))}return a[a.length-1]=1,`linear(${a.join(`, `)})`}export{e as t};
